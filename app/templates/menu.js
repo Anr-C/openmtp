@@ -1,7 +1,7 @@
 import { APP_NAME, APP_WEBSITE } from '../constants/meta';
 
-const inviteViaEmailSubject = `Android File Transfer for macOS - OpenMTP`;
+const inviteViaEmailSubject = `适用于 macOS 的安卓文件传输工具 - OpenMTP`;
 
-const inviteViaEmailBody = `Tired of using expensive, outdated, bug heavy, Android File Transfer apps for macOS? %0D%0A Download "${APP_NAME}" - The Most Advanced Android File Transfer App for macOS from ${APP_WEBSITE} for free. %0D%0A It's Safe, Transparent, Open-Source and FREE for a lifetime!`;
+const inviteViaEmailBody = `还在使用昂贵、过时且问题频发的 macOS 安卓文件传输应用吗？%0D%0A 免费从 ${APP_WEBSITE} 下载“${APP_NAME}”，体验先进的 macOS 安卓文件传输应用。%0D%0A 安全、透明、开源，并且永久免费！`;
 
 export const inviteViaEmail = `mailto:?Subject=${inviteViaEmailSubject}&Body=${inviteViaEmailBody}`;

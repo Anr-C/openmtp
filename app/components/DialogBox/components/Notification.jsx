@@ -26,7 +26,7 @@ class Notification extends PureComponent {
   render() {
     const {
       classes: styles,
-      titleText = `Message`,
+      titleText = `消息`,
       bodyText,
       trigger,
       fullWidthDialog,
@@ -57,7 +57,7 @@ class Notification extends PureComponent {
             color="primary"
             className={classNames(styles.btnPositive)}
           >
-            Close
+            关闭
           </Button>
         </DialogActions>
       </Dialog>

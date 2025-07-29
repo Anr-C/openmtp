@@ -38,7 +38,7 @@ function SnackbarThemeWrapper(props) {
           color="primary"
           className={styles.closeBtn}
         >
-          Close
+          关闭
         </Button>,
       ]}
       {...other}

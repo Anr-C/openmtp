@@ -1,1 +1,1 @@
-export const PRIVACY_POLICY_PAGE_TITLE = `Privacy Policy`;
+export const PRIVACY_POLICY_PAGE_TITLE = `隐私政策`;

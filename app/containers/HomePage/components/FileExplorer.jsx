@@ -146,28 +146,28 @@ const supportBtnsList = [
 const socialMediaShareBtnsList = [
   {
     enabled: true,
-    label: 'Find us on GitHub',
+    label: '在 GitHub 上找到我们',
     icon: faGithub,
     url: APP_GITHUB_URL,
     invert: false,
   },
   {
     enabled: true,
-    label: 'Share it on Twitter',
+    label: '分享到 Twitter',
     icon: faTwitter,
     url: twitterShareUrl,
     invert: false,
   },
   {
     enabled: true,
-    label: 'Share it on Facebook',
+    label: '分享到 Facebook',
     icon: faFacebook,
     url: fbShareUrl,
     invert: false,
   },
   {
     enabled: true,
-    label: 'Share it on Reddit',
+    label: '分享到 Reddit',
     icon: faReddit,
     url: redditShareUrl,
     invert: false,
@@ -2014,14 +2014,14 @@ class FileExplorer extends Component {
     return (
       <Fragment>
         <TextFieldEditDialog
-          titleText={`Rename a ${
-            rename.data.isFolder ? `folder` : `file`
-          } on your ${DEVICES_LABEL[deviceType]}?`}
-          bodyText={`Path: ${rename.data.path || ''}`}
+          titleText={`重命名您的 ${DEVICES_LABEL[deviceType]} 上的${
+            rename.data.isFolder ? `文件夹` : `文件`
+          }？`}
+          bodyText={`路径：${rename.data.path || ''}`}
           secondaryText={`${renameSecondaryText}`}
           trigger={rename.toggle}
           defaultValue={rename.data.name || ''}
-          label={rename.data.isFolder ? `New folder name` : `New file name`}
+          label={rename.data.isFolder ? `新文件夹名称` : `新文件名称`}
           id="renameDialog"
           required
           multiline={false}
@@ -2030,16 +2030,16 @@ class FileExplorer extends Component {
           fullWidthTextField
           autoFocus
           onClickHandler={this._handleRenameEditDialog}
-          btnPositiveText="Rename"
-          btnNegativeText="Cancel"
+          btnPositiveText="重命名"
+          btnNegativeText="取消"
           errors={rename.errors}
         />
         <TextFieldEditDialog
-          titleText={`Create a new folder on your ${DEVICES_LABEL[deviceType]}`}
-          bodyText={`Path: ${newFolder.data.path || ''}`}
+          titleText={`在您的 ${DEVICES_LABEL[deviceType]} 上新建文件夹`}
+          bodyText={`路径：${newFolder.data.path || ''}`}
           trigger={newFolder.toggle}
           defaultValue=""
-          label="New folder name"
+          label="新文件夹名称"
           id="newFolderDialog"
           required
           multiline={false}
@@ -2048,28 +2048,28 @@ class FileExplorer extends Component {
           fullWidthTextField
           autoFocus
           onClickHandler={this._handleNewFolderEditDialog}
-          btnPositiveText="Create"
-          btnNegativeText="Cancel"
+          btnPositiveText="创建"
+          btnNegativeText="取消"
           errors={newFolder.errors}
         />
         <ProgressBarDialog
           values={fileTransferProgess.values}
-          titleText={fileTransferProgess.titleText ?? 'Transferring files...'}
+          titleText={fileTransferProgess.titleText ?? '正在传输文件……'}
           trigger={togglePasteDialog}
           bottomText={fileTransferProgess.bottomText}
           fullWidthDialog
           maxWidthDialog="sm"
-          helpText="If the progress bar freezes while transferring the files, restart the app and reconnect the device. This is a known Android MTP bug."
+          helpText="如果文件传输时进度条停止，请重启应用并重新连接设备。这是 Android MTP 的已知问题。"
         >
           <div className={styles.socialMediaShareContainer}>
             <Typography className={styles.supportBtnsTitle}>
-              {`I've invested a significant amount of my time and energy into developing and maintaining this OpenSource application.`}
+              {`我投入了大量时间和精力来开发和维护这个开源应用。`}
               <span className={styles.supportBtnsTitleNewLine}>
-                {`I hate to run ads.`}&nbsp;Help me keep {APP_NAME}
+                {`我不希望投放广告。`}&nbsp;帮助我让 {APP_NAME}
                 &nbsp;
-                <span className={styles.supportBtnsBoldText}>Free</span>
-                &nbsp;and&nbsp;
-                <span className={styles.supportBtnsBoldText}>Open</span>!
+                <span className={styles.supportBtnsBoldText}>免费</span>
+                &nbsp;且&nbsp;
+                <span className={styles.supportBtnsBoldText}>开源</span>！
               </span>
             </Typography>
             <div className={styles.supportBtnsContainer}>
@@ -2108,7 +2108,7 @@ class FileExplorer extends Component {
             </div>
 
             <Typography className={styles.socialMediaShareTitle}>
-              Liked using the App?
+              喜欢使用这个应用吗？
             </Typography>
             <div className={styles.socialMediaShareBtnsContainer}>
               {socialMediaShareBtnsList.map((a, index) => (
@@ -2145,14 +2145,14 @@ class FileExplorer extends Component {
             </div>
 
             <Typography className={styles.nextReleaseTitle}>
-              {`The all-new, next-generation ${APP_NAME} is coming soon, with new features and big improvements to overall stability and performance. Thanks for all your support - stay tuned!`}
+              {`${APP_NAME} 全新下一代版本即将推出，带来更多功能以及稳定性和性能方面的大幅提升。感谢您的支持，敬请期待！`}
             </Typography>
           </div>
         </ProgressBarDialog>
         <ConfirmDialog
           fullWidthDialog
           maxWidthDialog="xs"
-          bodyText="Replace and merge the existing items?"
+          bodyText="要替换并合并现有项目吗？"
           trigger={togglePasteConfirmDialog}
           onClickHandler={this._handlePasteConfirm}
         />

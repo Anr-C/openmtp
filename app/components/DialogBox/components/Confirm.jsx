@@ -25,7 +25,7 @@ class Confirm extends PureComponent {
   render() {
     const {
       classes: styles,
-      titleText = `Confirm Action`,
+      titleText = `确认操作`,
       bodyText,
       trigger,
       fullWidthDialog,
@@ -52,14 +52,14 @@ class Confirm extends PureComponent {
             color="secondary"
             className={classNames(styles.btnNegative)}
           >
-            No
+            否
           </Button>
           <Button
             onClick={() => this._handleBtnClick({ confirm: true })}
             color="primary"
             className={classNames(styles.btnPositive)}
           >
-            Yes
+            是
           </Button>
         </DialogActions>
       </Dialog>

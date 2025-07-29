@@ -193,7 +193,7 @@ export class FileExplorerLocalDataSource {
       if (!_accessGranted) {
         return {
           data: null,
-          error: 'Permission denied',
+          error: '没有权限',
         };
       }
 
@@ -277,7 +277,7 @@ export class FileExplorerLocalDataSource {
   async renameFile({ filePath, newFilename }) {
     try {
       if (undefinedOrNull(filePath) || undefinedOrNull(newFilename)) {
-        return { error: `No files selected.`, stderr: null, data: null };
+        return { error: `未选择文件。`, stderr: null, data: null };
       }
 
       const _accessGranted = await this._requestUsageAccess({ filePath });
@@ -285,7 +285,7 @@ export class FileExplorerLocalDataSource {
       if (!_accessGranted) {
         return {
           data: null,
-          error: 'Permission denied',
+          error: '没有权限',
         };
       }
 
@@ -317,7 +317,7 @@ export class FileExplorerLocalDataSource {
   async deleteFiles({ fileList }) {
     try {
       if (!fileList || fileList.length < 1) {
-        return { error: `No files selected.`, stderr: null, data: null };
+        return { error: `未选择文件。`, stderr: null, data: null };
       }
 
       for (let i = 0; i < fileList.length; i += 1) {
@@ -329,7 +329,7 @@ export class FileExplorerLocalDataSource {
         if (!_accessGranted) {
           return {
             data: null,
-            error: 'Permission denied',
+            error: '没有权限',
           };
         }
 
@@ -374,7 +374,7 @@ export class FileExplorerLocalDataSource {
       if (!_accessGranted) {
         return {
           data: null,
-          error: 'Permission denied',
+          error: '没有权限',
         };
       }
 
@@ -425,7 +425,7 @@ export class FileExplorerLocalDataSource {
         if (!_accessGranted) {
           return {
             data: null,
-            error: 'Permission denied',
+            error: '没有权限',
           };
         }
 

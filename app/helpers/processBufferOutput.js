@@ -61,47 +61,47 @@ export const processMtpBuffer = async ({ error, stderr, mtpMode }) => {
 };
 
 export const mtpErrors = {
-  [MTP_ERROR.ErrorMtpDetectFailed]: `No ${
+  [MTP_ERROR.ErrorMtpDetectFailed]: `未找到 ${
     DEVICES_LABEL[DEVICE_TYPE.mtp]
-  } or MTP device found.`,
+  } 或 MTP 设备。`,
   [MTP_ERROR.ErrorDeviceChanged]: null,
-  [MTP_ERROR.ErrorMtpLockExists]: `Easy tiger! MTP is not so quick as you are`,
-  [MTP_ERROR.ErrorDeviceSetup]: `An error occured while setting up the ${
+  [MTP_ERROR.ErrorMtpLockExists]: `请稍候！MTP 没有您这么快。`,
+  [MTP_ERROR.ErrorDeviceSetup]: `设置 ${
     DEVICES_LABEL[DEVICE_TYPE.mtp]
-  }`,
-  [MTP_ERROR.ErrorDeviceLocked]: `Unlock your ${
+  } 时出错。`,
+  [MTP_ERROR.ErrorDeviceLocked]: `请解锁您的 ${
     DEVICES_LABEL[DEVICE_TYPE.mtp]
-  } and refresh again`,
-  [MTP_ERROR.ErrorMultipleDevice]: 'Multiple MTP devices found',
-  [MTP_ERROR.ErrorAllowStorageAccess]: `Accept MTP access to your ${
+  }，然后重试。`,
+  [MTP_ERROR.ErrorMultipleDevice]: '检测到多个 MTP 设备。',
+  [MTP_ERROR.ErrorAllowStorageAccess]: `请允许 MTP 访问您的 ${
     DEVICES_LABEL[DEVICE_TYPE.mtp]
-  }'s storage and refresh again`,
+  } 存储空间，然后重试。`,
   [MTP_ERROR.ErrorDeviceInfo]:
-    'An error occured while fetching the device information',
+    '获取设备信息时出错。',
   [MTP_ERROR.ErrorStorageInfo]:
-    'An error occured while fetching the storage information',
-  [MTP_ERROR.ErrorNoStorage]: `Your ${
+    '获取存储空间信息时出错。',
+  [MTP_ERROR.ErrorNoStorage]: `无法访问您的 ${
     DEVICES_LABEL[DEVICE_TYPE.mtp]
-  } storage is inaccessible.`,
+  } 存储空间。`,
   [MTP_ERROR.ErrorStorageFull]: `${
     DEVICES_LABEL[DEVICE_TYPE.mtp]
-  } storage is full`,
-  [MTP_ERROR.ErrorListDirectory]: `An error occured while listing the ${
+  } 存储空间已满。`,
+  [MTP_ERROR.ErrorListDirectory]: `列出 ${
     DEVICES_LABEL[DEVICE_TYPE.mtp]
-  } directory! Try again.`,
-  [MTP_ERROR.ErrorFileNotFound]: 'File not found',
-  [MTP_ERROR.ErrorFilePermission]: `Operation not permitted`,
-  [MTP_ERROR.ErrorLocalFileRead]: `The file is inaccessible`,
-  [MTP_ERROR.ErrorInvalidPath]: 'Invalid path',
+  } 目录时出错！请重试。`,
+  [MTP_ERROR.ErrorFileNotFound]: '文件未找到。',
+  [MTP_ERROR.ErrorFilePermission]: `不允许执行此操作。`,
+  [MTP_ERROR.ErrorLocalFileRead]: `无法访问该文件。`,
+  [MTP_ERROR.ErrorInvalidPath]: '路径无效。',
   [MTP_ERROR.ErrorFileTransfer]:
-    'An error occured while transferring the file! Try again.',
+    '传输文件时出错！请重试。',
   [MTP_ERROR.ErrorFileObjectRead]:
-    'An error occured while reading the MTP file object! Try again.',
+    '读取 MTP 文件对象时出错！请重试。',
   [MTP_ERROR.ErrorSendObject]:
-    'An error occured while sending the object! Try again.',
-  [MTP_ERROR.ErrorGeneral]: `Oops.. Your ${
+    '发送对象时出错！请重试。',
+  [MTP_ERROR.ErrorGeneral]: `您的 ${
     DEVICES_LABEL[DEVICE_TYPE.mtp]
-  } has gone crazy! Try again.`,
+  } 发生异常！请重试。`,
 };
 
 /**
@@ -113,7 +113,7 @@ export const mtpErrors = {
  * @private
  */
 export const _processKalamMtpBuffer = async ({ stderr }) => {
-  const googleAndroidFileTransferIsActive = `Quit 'Android File Transfer' app (by Google) and Refresh`;
+  const googleAndroidFileTransferIsActive = `请退出 Google 的“Android File Transfer”应用，然后刷新。`;
 
   let processedErrorValue = null;
 
@@ -346,8 +346,8 @@ export const _processLegacyMtpBuffer = async ({ error, stderr }) => {
     invalidObjectHandle: `invalid response code InvalidObjectHandle`,
     invalidStorageID: `invalid response code InvalidStorageID`,
     fileNotFound: `could not find`,
-    noFilesSelected: `No files selected`,
-    invalidPath: `Invalid path`,
+    noFilesSelected: `未选择文件`,
+    invalidPath: `路径无效`,
     noSuchFiles: `No such file or directory`,
     writePipe: `WritePipe`,
     mtpStorageNotAccessible1: `MTP storage not accessible`,
@@ -358,23 +358,23 @@ export const _processLegacyMtpBuffer = async ({ error, stderr }) => {
 
   // Error output shown to the user as a snackbar.
   const errorDictionary = {
-    noPerm: `Operation not permitted.`,
-    noMtp: `No ${DEVICES_LABEL[DEVICE_TYPE.mtp]} or MTP device found.`,
-    googleAndroidFileTransferIsActive: `Quit 'Android File Transfer' app (by Google) and Refresh.`,
-    deviceLocked: `Unlock your ${
+    noPerm: `不允许执行此操作。`,
+    noMtp: `未找到 ${DEVICES_LABEL[DEVICE_TYPE.mtp]} 或 MTP 设备。`,
+    googleAndroidFileTransferIsActive: `请退出 Google 的“Android File Transfer”应用，然后刷新。`,
+    deviceLocked: `请解锁您的 ${
       DEVICES_LABEL[DEVICE_TYPE.mtp]
-    } and refresh again`,
-    unResponsive: `Your ${
+    }，然后重试。`,
+    unResponsive: `您的 ${
       DEVICES_LABEL[DEVICE_TYPE.mtp]
-    } is not responding. Reload or reconnect the device.`,
-    mtpStorageNotAccessible: `Your ${
+    }没有响应。请刷新或重新连接设备。`,
+    mtpStorageNotAccessible: `无法访问您的 ${
       DEVICES_LABEL[DEVICE_TYPE.mtp]
-    } storage is not accessible.`,
-    fileNotFound: `File not found! Try again.`,
-    partialDeletion: `The path is inaccessible.`,
-    common: `Oops.. Your ${
+    }存储空间。`,
+    fileNotFound: `文件未找到！请重试。`,
+    partialDeletion: `无法访问该路径。`,
+    common: `您的 ${
       DEVICES_LABEL[DEVICE_TYPE.mtp]
-    } has gone crazy! Try again.`,
+    }发生异常！请重试。`,
   };
 
   const errorStringified =
@@ -586,12 +586,12 @@ export const _processLegacyMtpBuffer = async ({ error, stderr }) => {
 
 // Error output shown to the user as a snackbar.
 export const localErrorDictionary = {
-  noPerm: `Operation not permitted`,
-  commandFailed: `Could not complete! Try again.`,
-  common: `Oops.. Your device has gone crazy! Try again.`,
-  unResponsive: `Device is not responding! Reload`,
-  invalidPath: `Invalid path`,
-  fileNotFound: `File not found! Try again.`,
+  noPerm: `不允许执行此操作。`,
+  commandFailed: `无法完成操作！请重试。`,
+  common: `设备发生异常！请重试。`,
+  unResponsive: `设备没有响应！请刷新。`,
+  invalidPath: `路径无效。`,
+  fileNotFound: `文件未找到！请重试。`,
 };
 
 export const processLocalBuffer = ({ error, stderr }) => {

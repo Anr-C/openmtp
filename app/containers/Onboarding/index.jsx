@@ -61,7 +61,7 @@ class Onboarding extends PureComponent {
         onClose={() => this._handleClose()}
         open={fireOnboarding}
       >
-        <DialogTitle>Release at a Glance!</DialogTitle>
+        <DialogTitle>版本更新概览</DialogTitle>
         <DialogContent>
           <div className={styles.contentBox}>
             <WhatsNew hideTitle={false} />
@@ -75,7 +75,7 @@ class Onboarding extends PureComponent {
             color="primary"
             className={styles.btnPositive}
           >
-            Close
+            关闭
           </Button>
         </DialogActions>
       </Dialog>

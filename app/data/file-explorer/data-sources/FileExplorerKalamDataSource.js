@@ -353,7 +353,7 @@ export class FileExplorerKalamDataSource {
 
       if (isEmpty(fileList) || !isArray(fileList)) {
         onError({
-          error: `No files selected`,
+          error: `未选择文件`,
           stderr: null,
           data: null,
         });

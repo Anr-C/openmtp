@@ -26,7 +26,7 @@ class WhatsNew extends PureComponent {
             className={styles.title}
             color="secondary"
           >
-            What&apos;s new in {APP_NAME}-{APP_VERSION}?
+            {APP_NAME}-{APP_VERSION} 的更新内容
           </Typography>
         )}
 
@@ -36,8 +36,8 @@ class WhatsNew extends PureComponent {
               <CheckCircleIcon htmlColor="#4caf50" />
             </ListItemIcon>
             <ListItemText
-              primary="Added support for macOS 27 Golden Gate"
-              secondary="Fixes a crash on launch on macOS 27 Golden Gate"
+              primary="增加对 macOS 27 Golden Gate 的支持"
+              secondary="修复在 macOS 27 Golden Gate 上启动时崩溃的问题"
             />
           </ListItem>
 
@@ -46,8 +46,8 @@ class WhatsNew extends PureComponent {
               <NewReleasesIcon htmlColor="#ff9800" />
             </ListItemIcon>
             <ListItemText
-              primary={`The next generation of ${APP_NAME} is on its way`}
-              secondary="A major upgrade with new features, and big improvements to overall stability and performance is in the works and coming soon. Stay tuned, thanks for all the support!"
+              primary={`新一代 ${APP_NAME} 即将到来`}
+              secondary="一项包含全新功能、且在整体稳定性和性能上有大幅提升的重大升级正在开发中，即将推出。敬请期待，感谢大家的一路支持！"
             />
           </ListItem>
 
@@ -57,8 +57,8 @@ class WhatsNew extends PureComponent {
                 <SystemUpdate htmlColor="#fa4d0a" />
               </ListItemIcon>
               <ListItemText
-                primary={`We have now officially retired the support for '${MTP_MODE.kalam}' Kernel on macOS 10.13 (OS X El High Sierra) and lower`}
-                secondary={`However the '${MTP_MODE.legacy}' MTP mode will continue working on these outdated machines`}
+                primary={`我们现已正式停止在 macOS 10.13 (OS X High Sierra) 及更低版本上对 '${MTP_MODE.kalam}' 内核的支持`}
+                secondary={`不过，'${MTP_MODE.legacy}' MTP 模式将继续在这些旧机器上运行`}
               />
             </ListItem>
           )}

@@ -187,7 +187,7 @@ export default class ToolbarAreaPane extends PureComponent {
           onClickHandler={onDeleteConfirmDialog}
         />
         <SelectionDialog
-          titleText="Select Storage Option"
+          titleText="选择存储空间"
           list={_mtpStoragesList}
           id="selectionDialog"
           showAvatar
@@ -199,7 +199,7 @@ export default class ToolbarAreaPane extends PureComponent {
 
         {showMtpModeSelection && (
           <SelectionDialog
-            titleText="Select MTP Mode"
+            titleText="选择 MTP 模式"
             list={mtpModeList}
             id="selectionDialog"
             showAvatar

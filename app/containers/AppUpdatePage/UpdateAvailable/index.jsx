@@ -86,10 +86,10 @@ class AppUpdatePage extends Component {
       return (
         <div>
           <Helmet titleTemplate="%s">
-            <title>Software Update</title>
+            <title>软件更新</title>
           </Helmet>
           <Typography variant="subtitle1" className={styles.loadingText}>
-            Fetching Update Information...
+            正在获取更新信息……
           </Typography>
         </div>
       );
@@ -104,18 +104,17 @@ class AppUpdatePage extends Component {
     return (
       <div className={styles.root}>
         <Helmet titleTemplate="%s">
-          <title>Software Update</title>
+          <title>软件更新</title>
         </Helmet>
         <Typography variant="subtitle1" className={styles.title}>
-          A new version of {APP_NAME} is available!
+          {APP_NAME} 有新版本可用！
         </Typography>
         <Typography variant="caption">
-          {releaseName} is now available &ndash; you have {APP_VERSION}. Would
-          you like to download it now?
+          版本 {releaseName} 现已发布。您当前的版本是 {APP_VERSION}，要立即下载吗？
         </Typography>
 
         <Typography variant="body2" className={styles.releaseNotes}>
-          Release Notes:
+          更新说明：
         </Typography>
 
         <div className={styles.scrollContainer}>
@@ -135,14 +134,14 @@ class AppUpdatePage extends Component {
             color="secondary"
             className={styles.btnNegative}
           >
-            No
+            否
           </Button>
           <Button
             onClick={() => this._handleBtnClick({ confirm: true })}
             color="primary"
             className={styles.btnPositive}
           >
-            Yes
+            是
           </Button>
         </div>
       </div>

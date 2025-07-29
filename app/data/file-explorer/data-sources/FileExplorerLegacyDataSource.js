@@ -541,7 +541,7 @@ export class FileExplorerLegacyDataSource {
   async renameFile({ filePath, newFilename, storageId }) {
     try {
       if (undefinedOrNull(filePath) || undefinedOrNull(newFilename)) {
-        return { error: `No files selected.`, stderr: null, data: null };
+        return { error: `未选择文件。`, stderr: null, data: null };
       }
 
       const storageSelectCmd = `"storage ${storageId}"`;
@@ -579,7 +579,7 @@ export class FileExplorerLegacyDataSource {
   async deleteFiles({ fileList, storageId }) {
     try {
       if (!fileList || fileList.length < 1) {
-        return { error: `No files selected.`, stderr: null, data: null };
+        return { error: `未选择文件。`, stderr: null, data: null };
       }
 
       const storageSelectCmd = `"storage ${storageId}"`;
@@ -756,7 +756,7 @@ export class FileExplorerLegacyDataSource {
 
       if (isEmpty(fileList) || !isArray(fileList)) {
         onError({
-          error: `No files selected`,
+          error: `未选择文件`,
           stderr: null,
           data: null,
         });

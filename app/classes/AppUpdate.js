@@ -130,8 +130,8 @@ export default class AppUpdate {
 
         if (this.isNetworkError(error)) {
           this.spitMessageDialog(
-            'Update Error',
-            'Oops.. A network error occured. Try again!',
+            '更新错误',
+            '网络错误，请重试！',
             'error'
           );
 
@@ -141,8 +141,8 @@ export default class AppUpdate {
         }
 
         this.spitMessageDialog(
-          'Update Error',
-          'Oops.. Some error occured while updating the app. Try again!',
+          '更新错误',
+          '更新应用时发生错误，请重试！',
           'error'
         );
 
@@ -300,9 +300,9 @@ export default class AppUpdate {
           }
 
           const { response: buttonIndex } = await dialog.showMessageBox({
-            title: 'No Updates Found',
-            message: 'You have the latest version installed.',
-            buttons: ['Close'],
+            title: '未发现更新',
+            message: '您已安装最新版本。',
+            buttons: ['关闭'],
           });
 
           switch (buttonIndex) {
@@ -319,10 +319,9 @@ export default class AppUpdate {
 
       if (this.updateStatus === UPDATER_STATUS.updateInProgress) {
         const { response: buttonIndex } = await dialog.showMessageBox({
-          title: 'Update in progress',
-          message:
-            'Another update is in progess. Are you sure want to restart the update?',
-          buttons: ['Cancel', 'Yes'],
+          title: '更新进行中',
+          message: '另一个更新正在进行。确定要重新开始更新吗？',
+          buttons: ['取消', '是'],
         });
 
         switch (buttonIndex) {
@@ -501,7 +500,7 @@ export default class AppUpdate {
         const { response: buttonIndex } = await dialog.showMessageBox({
           title,
           message,
-          buttons: ['Close'],
+          buttons: ['关闭'],
         });
 
         switch (buttonIndex) {

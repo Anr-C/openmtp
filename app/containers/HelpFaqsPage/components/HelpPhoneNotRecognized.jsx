@@ -76,12 +76,11 @@ class HelpPhoneNotRecognized extends PureComponent {
             <TouchAppIcon />
           </ListItemIcon>
           <ListItemText
-            primary="On your device, tap the 'Charging this device via
-                  USB' notification"
+            primary="在您的设备上，点击“通过USB为此设备充电”的通知"
             secondary={
               <img
                 src={imgsrc(`help/usb-notification-charging-via-usb.png`)}
-                alt="Use USB for"
+                alt="通过USB充电"
                 className={styles.imagePlaceholder}
               />
             }
@@ -92,11 +91,11 @@ class HelpPhoneNotRecognized extends PureComponent {
             <RadioButtonCheckedIcon />
           </ListItemIcon>
           <ListItemText
-            primary="Under 'Use USB for' select File Transfer"
+            primary="在“USB用途”中选择“文件传输”"
             secondary={
               <img
                 src={imgsrc(`help/transfer-media-permission.png`)}
-                alt="Allow access to the device data"
+                alt="文件传输"
                 className={styles.imagePlaceholder}
               />
             }
@@ -117,7 +116,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <ListItemIcon>
             <LockOpenIcon />
           </ListItemIcon>
-          <ListItemText primary="Unlock your Android device" />
+          <ListItemText primary="请解锁您的安卓设备" />
         </ListItem>
 
         <ListItem>
@@ -125,8 +124,8 @@ class HelpPhoneNotRecognized extends PureComponent {
             <UsbIcon />
           </ListItemIcon>
           <ListItemText
-            primary={`Unplug your ${deviceLabel.toLowerCase()} and reconnect it`}
-            secondary={`Follow the instructions below if your ${deviceLabel.toLowerCase()} is still undetected`}
+            primary={`请拔掉您的${deviceLabel.toLowerCase()}并重新连接`}
+            secondary={`如果您的${deviceLabel.toLowerCase()}仍未被识别，请按照以下说明操作`}
           />
         </ListItem>
 
@@ -135,11 +134,11 @@ class HelpPhoneNotRecognized extends PureComponent {
             <TouchAppIcon />
           </ListItemIcon>
           <ListItemText
-            primary="On your device, tap the 'Transferring media files' notification"
+            primary="在您的设备上，点击“正在传输媒体文件”的通知"
             secondary={
               <img
                 src={imgsrc(`help/usb-notification-transferring-media.png`)}
-                alt="Transferring media files"
+                alt="传输媒体文件"
                 className={styles.imagePlaceholder}
               />
             }
@@ -150,11 +149,11 @@ class HelpPhoneNotRecognized extends PureComponent {
             <RadioButtonCheckedIcon />
           </ListItemIcon>
           <ListItemText
-            primary="Under 'Use USB for' select 'Charging'"
+            primary="在“USB用途”中选择“充电”"
             secondary={
               <img
                 src={imgsrc(`help/charge-only-permission.png`)}
-                alt="Charging"
+                alt="仅充电"
                 className={styles.imagePlaceholder}
               />
             }
@@ -168,7 +167,7 @@ class HelpPhoneNotRecognized extends PureComponent {
             <FiberManualRecordIcon />
           </ListItemIcon>
           <ListItemText
-            primary="It should connect automatically"
+            primary="设备应会自动连接"
             secondary={hotplugSettingText}
           />
         </ListItem>
@@ -177,7 +176,7 @@ class HelpPhoneNotRecognized extends PureComponent {
             <CachedIcon />
           </ListItemIcon>
           <ListItemText
-            primary={`Tap on the 'Refresh' button in the app if the ${deviceLabel.toLowerCase()} doesn't get connected automatically`}
+            primary={`如果${deviceLabel.toLowerCase()}未能自动连接，请点击应用中的“刷新”按钮`}
             secondary={hotplugSettingText}
           />
         </ListItem>
@@ -187,11 +186,11 @@ class HelpPhoneNotRecognized extends PureComponent {
             <TouchAppIcon />
           </ListItemIcon>
           <ListItemText
-            primary={`Tap on the "Allow" button if you see the "Allow access to the device data" pop-up`}
+            primary={`Tap on the "Allow" button, if you see the "Allow access to the device data" pop up`}
             secondary={
               <img
                 src={imgsrc(`help/allow-data-access.png`)}
-                alt="Allow access to the device data"
+                alt="允许访问设备数据"
                 className={styles.imagePlaceholder}
               />
             }
@@ -214,7 +213,7 @@ class HelpPhoneNotRecognized extends PureComponent {
             <ListItemIcon>
               <LockOpenIcon />
             </ListItemIcon>
-            <ListItemText primary="Unlock your Android device" />
+            <ListItemText primary="请解锁您的安卓设备" />
           </ListItem>
         )}
 
@@ -224,7 +223,7 @@ class HelpPhoneNotRecognized extends PureComponent {
               <UsbIcon />
             </ListItemIcon>
             <ListItemText
-              primary={`Unplug your ${deviceLabel.toLowerCase()} and reconnect it`}
+              primary={`请拔掉您的${deviceLabel.toLowerCase()}并重新连接`}
             />
           </ListItem>
         )}
@@ -236,7 +235,7 @@ class HelpPhoneNotRecognized extends PureComponent {
             <FiberManualRecordIcon />
           </ListItemIcon>
           <ListItemText
-            primary="It should connect automatically"
+            primary="设备应会自动连接"
             secondary={hotplugSettingText}
           />
         </ListItem>
@@ -245,7 +244,7 @@ class HelpPhoneNotRecognized extends PureComponent {
             <CachedIcon />
           </ListItemIcon>
           <ListItemText
-            primary={`Tap on the 'Refresh' button in the app if the ${deviceLabel.toLowerCase()} doesn't get connected automatically`}
+            primary={`如果${deviceLabel.toLowerCase()}未能自动连接，请点击应用中的“刷新”按钮`}
             secondary={hotplugSettingText}
           />
         </ListItem>
@@ -265,50 +264,37 @@ class HelpPhoneNotRecognized extends PureComponent {
             <>
               <Typography component="p" variant="body2">
                 <strong>{APP_NAME}</strong> was a project that I started to
-                solve a problem that was so personal to me. But I always knew
-                that there&apos;s a community that&apos;s facing the same
-                problem as I did.
+                solve a problem that was so personal to me. But I always knew,
+                that there&apos;s a community, whose facing the same problem as
+                I did.
               </Typography>
               <Typography component="p" variant="body2" paragraph>
-                I wasn&apos;t wrong, I guess. Now, we are a strong community
-                with users from over&nbsp;
-                <strong>180 countries</strong>. It&apos;s overwhelming to see
-                the response that I have received from all of you, not just
-                appreciating the app, but also giving me suggestions and
-                feedback to improve it.
+                我想我没有错。现在，我们是一个来自<strong>180多个国家</strong>的强大社区。看到大家对应用的反馈，不仅是赞赏，还有建议和改进意见，真的让人感到欣慰。
               </Typography>
               <Typography component="p" variant="body2">
-                As they say, you build for the community and learn from it.
+                正如人们所说，为社区而建，从社区中学习。
               </Typography>
               <Typography component="p" variant="body2" paragraph>
-                I read each and every message that you send and am constantly
-                working to improve the app based on your feedback. Keep sending
-                more of those :)
+                我阅读了您发送的每一条消息，并根据您的反馈不断改进应用。请继续发送更多的反馈 :)
               </Typography>
               <Typography component="p" variant="body2" paragraph>
-                Some of you have been telling me that there are issues with
-                connecting certain mobile phones (<i>mostly Samsung</i>) to{' '}
-                {APP_NAME}. I have been working hard to fix this issue by
-                migrating the existing MTP Kernel to a better one.
+                有些用户告诉我，某些手机（<i>主要是三星</i>）连接到 {APP_NAME} 时存在问题。我一直在努力通过迁移现有的 MTP 内核到更好的内核来解决这个问题。
               </Typography>
               <Typography component="p" variant="body2" paragraph>
-                You may reach out to me at&nbsp;
+                您可以通过以下方式与我联系：
                 <a
                   href={`mailto:${AUTHOR_EMAIL}?Subject=${helpPhoneNotConnecting}&Body=${APP_NAME} - ${APP_VERSION}`}
                 >
                   {AUTHOR_EMAIL}
                 </a>
-                &nbsp;or check out this&nbsp;
-                <a onClick={this._handleGithubThreadTap}>thread</a>
-                &nbsp;on GitHub for tracking the same,&nbsp;
-                <i>
-                  to collaborate and make this community bigger and stronger
-                </i>
-                !
+                或查看此
+                <a onClick={this._handleGithubThreadTap}>GitHub 线程</a>
+                ，以跟踪问题，
+                <i>共同协作，让这个社区变得更大更强</i>！
               </Typography>
               <Typography component="p" variant="body2" paragraph>
-                If you&apos;d like to support my work or buy me a cup of coffee,
-                you can contribute via&nbsp;Paypal:&nbsp;
+                If you&apos;d like to support my work or buy me up a cup of
+                coffee, you can contribute via&nbsp;Paypal:&nbsp;
                 <a
                   onClick={(events) => {
                     openExternalUrl(SUPPORT_PAYPAL_URL, events);
@@ -316,7 +302,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                 >
                   {SUPPORT_PAYPAL_URL}
                 </a>
-                &nbsp;or Buy me a coffee:&nbsp;
+                或 Buy me a coffee：
                 <a
                   onClick={(events) => {
                     openExternalUrl(BUY_ME_A_COFFEE_URL, events);
@@ -324,21 +310,21 @@ class HelpPhoneNotRecognized extends PureComponent {
                 >
                   {BUY_ME_A_COFFEE_URL}
                 </a>
-                .
+                。
               </Typography>
               <Typography component="p" variant="h6" paragraph>
-                FAQs
+                常见问题
               </Typography>
             </>
           )}
 
           {isKalamModeDisabled && (
             <Accordion className={styles.expansionRoot}>
-              {/* <----- Kalam Mode is disabled -----> */}
+              {/* <----- Kalam Mode is disabed -----> */}
 
               <AccordionSummary expandIcon={<ExpandMoreIcon />}>
                 <Typography className={styles.heading}>
-                  {`Upgrade your Mac's OS version for better app experience`}
+                  {`Upgrade you mac's OS version for better app experience`}
                 </Typography>
               </AccordionSummary>
               <AccordionDetails>
@@ -348,7 +334,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                       <SystemUpdate />
                     </ListItemIcon>
                     <ListItemText
-                      primary={`We have now officially retired support for the '${MTP_MODE.kalam}' Kernel on 'macOS 10.13' (OS X High Sierra) and lower. Only the '${MTP_MODE.legacy}' MTP mode will continue working on these outdated machines.`}
+                      primary={`We have now officially retired the support for '${MTP_MODE.kalam}' Kernel on 'macOS 10.13' (OS X El High Sierra) and lower. Only the '${MTP_MODE.legacy}' MTP mode will continue working on these outdated machines.`}
                     />
                   </ListItem>
 
@@ -357,7 +343,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                       <SystemUpdate />
                     </ListItemIcon>
                     <ListItemText
-                      primary={`Only the latest 3 versions of macOS will receive the '${MTP_MODE.kalam}' Kernel updates, which include support for new devices, fixes, and stability improvements`}
+                      primary={`Only the latest 3 versions of macOS will receive the '${MTP_MODE.kalam}' Kernel updates, which includes new devices support, fixes, stability improvements`}
                     />
                   </ListItem>
                 </List>
@@ -370,7 +356,7 @@ class HelpPhoneNotRecognized extends PureComponent {
 
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`My ${deviceLabel.toLowerCase()} is not connecting`}
+                {`我的 ${deviceLabel.toLowerCase()} 无法连接`}
               </Typography>
             </AccordionSummary>
             <AccordionDetails>
@@ -380,13 +366,13 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <CloseIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`Quit Google Drive, Android File Transfer, Dropbox, OneDrive, Preview (for macOS Ventura or newer) or any other app that might be reading USB`}
+                    primary={`Quit Google drive, Android File Transfer, Dropbox, OneDrive, Preview (for macOS ventura) or any other app that might be reading USB`}
                     secondary={
                       <span>
                         {`Uninstall 'Android File Transfer' by Google if it
-                              keeps popping up every time you connect your
+                              keeps popping up everytime you connect your
                               Android device. The most recent versions of Google
-                              Drive and Dropbox are known to interfere with ${APP_NAME}. Completely quitting these apps may fix
+                              drive and Dropbox are known to interfere with ${APP_NAME}. Completely quiting these apps may fix
                               this issue. `}
                         <a
                           onClick={(events) => {
@@ -396,7 +382,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                             );
                           }}
                         >
-                          Read more...
+                          阅读更多...
                         </a>
                       </span>
                     }
@@ -408,8 +394,8 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <ToggleOffIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`If you face frequent device disconnections, turn off 'USB Hotplug'`}
-                    secondary={`Settings > General Tab`}
+                    primary={`如果设备频繁断开连接，请关闭“USB 热插拔”功能`}
+                    secondary={`设置 > 常规选项卡`}
                   />
                 </ListItem>
 
@@ -422,7 +408,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`I have Google Drive installed on my ${
+                {`I have Google drive installed on my ${
                   DEVICES_LABEL[DEVICE_TYPE.local]
                 }`}
               </Typography>
@@ -435,11 +421,11 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <DeleteIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`The most recent versions of Google Drive are known to interfere with ${APP_NAME}. Simply quitting Google Drive may fix this issue`}
+                    primary={`The most recent versions of Google drive is known to interfere with ${APP_NAME}. Simply quiting Google drive may fix this issue`}
                     secondary={
                       <img
                         src={imgsrc(`help/google-drive-not-connecting.png`)}
-                        alt="Files and Folders"
+                        alt="文件和文件夹"
                         className={styles.imagePlaceholder}
                       />
                     }
@@ -455,9 +441,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`I have Dropbox installed on my ${
-                  DEVICES_LABEL[DEVICE_TYPE.local]
-                }`}
+                {`我在 ${DEVICES_LABEL[DEVICE_TYPE.local]} 上安装了 Dropbox`}
               </Typography>
             </AccordionSummary>
 
@@ -468,7 +452,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <DeleteIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`The most recent versions of Dropbox are known to interfere with ${APP_NAME}. Simply quitting Dropbox may fix this issue`}
+                    primary={`The most recent versions of Dropbox is known to interfere with ${APP_NAME}. Simply quiting Dropbox may fix this issue`}
                   />
                 </ListItem>
 
@@ -482,7 +466,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`The app goes blank while trying to connect a Samsung device`}
+                {`应用在尝试连接三星设备时变为空白`}
               </Typography>
             </AccordionSummary>
             <AccordionDetails>
@@ -492,15 +476,14 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <DeleteIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary="Uninstall Samsung Smart Switch if installed"
+                    primary="如果已安装 Samsung SmartSwitch，请将其卸载"
                     secondary={
                       <a
                         onClick={(events) => {
                           openExternalUrl(DELETE_KEIS_SMARTSWITCH_URL, events);
                         }}
                       >
-                        How to remove Samsung Smart Switch and drivers from your
-                        MacBook
+                        如何从 MacBook 中移除 Samsung SmartSwitch 及其驱动
                       </a>
                     }
                   />
@@ -510,7 +493,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                   <ListItemIcon>
                     <ReplayIcon />
                   </ListItemIcon>
-                  <ListItemText primary={`Restart ${APP_NAME}`} />
+                  <ListItemText primary={`重新启动 ${APP_NAME}`} />
                 </ListItem>
 
                 <RenderBasicConnection />
@@ -523,7 +506,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`I keep seeing "${mtpErrors[[MTP_ERROR.ErrorDeviceSetup]]}"`}
+                {`我总是看到 "${mtpErrors[[MTP_ERROR.ErrorDeviceSetup]]}"`}
               </Typography>
             </AccordionSummary>
             <AccordionDetails>
@@ -537,7 +520,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`I keep seeing "${
+                {`我总是看到 "${
                   mtpErrors[[MTP_ERROR.ErrorAllowStorageAccess]]
                 }"`}
               </Typography>
@@ -549,18 +532,18 @@ class HelpPhoneNotRecognized extends PureComponent {
                   <ListItemIcon>
                     <LockOpenIcon />
                   </ListItemIcon>
-                  <ListItemText primary="Unlock your Android device" />
+                  <ListItemText primary="请解锁您的安卓设备" />
                 </ListItem>
                 <ListItem>
                   <ListItemIcon>
                     <TouchAppIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`Tap on the "Allow" button if you see the "Allow access to the device data" pop-up`}
+                    primary={`Tap on the "Allow" button, if you see the "Allow access to the device data" pop up`}
                     secondary={
                       <img
                         src={imgsrc(`help/allow-data-access.png`)}
-                        alt="Allow access to the device data"
+                        alt="允许访问设备数据"
                         className={styles.imagePlaceholder}
                       />
                     }
@@ -571,8 +554,8 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <FiberManualRecordIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`If you don't see the "Allow access to the device data" pop-up, then reconnect your ${deviceLabel.toLowerCase()}`}
-                    secondary={`Follow the instructions below if your ${deviceLabel.toLowerCase()} is still undetected`}
+                    primary={`如果没有看到“允许访问设备数据”弹窗，请重新连接您的${deviceLabel.toLowerCase()}`}
+                    secondary={`如果仍未检测到您的${deviceLabel.toLowerCase()}，请按照以下说明操作`}
                   />
                 </ListItem>
 
@@ -581,7 +564,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <FiberManualRecordIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`If you are prompted to "Allow access to the device data" multiple times, then reconnect your ${deviceLabel.toLowerCase()} and try again`}
+                    primary={`如果多次出现“允许访问设备数据”提示，请重新连接您的${deviceLabel.toLowerCase()}后重试`}
                   />
                 </ListItem>
               </List>
@@ -592,7 +575,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`I am prompted to "Allow access to the device data" multiple times`}
+                {`我被多次提示 "允许访问设备数据"`}
               </Typography>
             </AccordionSummary>
 
@@ -607,7 +590,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`Refresh button is stuck`}
+                {`刷新按钮卡住了`}
               </Typography>
             </AccordionSummary>
 
@@ -622,7 +605,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`I keep seeing "${
+                {`我总是看到 "${
                   mtpErrors[[MTP_ERROR.ErrorMultipleDevice]]
                 }"`}
               </Typography>
@@ -634,13 +617,13 @@ class HelpPhoneNotRecognized extends PureComponent {
                   <ListItemIcon>
                     <FiberManualRecordIcon />
                   </ListItemIcon>
-                  <ListItemText primary="Unplug all your MTP devices" />
+                  <ListItemText primary="拔掉所有MTP设备" />
                 </ListItem>
                 <ListItem>
                   <ListItemIcon>
                     <UsbIcon />
                   </ListItemIcon>
-                  <ListItemText primary="Plug your MTP devices" />
+                  <ListItemText primary="插入您的MTP设备" />
                 </ListItem>
 
                 <RenderBasicConnection showUnplugPhone={false} />
@@ -652,7 +635,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`My ${deviceLabel.toLowerCase()} gets disconnected every time the display goes to sleep`}
+                {`My ${deviceLabel.toLowerCase()} gets disconnected everytime the display goes into sleep`}
               </Typography>
             </AccordionSummary>
 
@@ -663,7 +646,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <FiberManualRecordIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`In a very rare case your ${deviceLabel.toLowerCase()} may get disconnected when your display goes to sleep. This may disrupt any active file transfers`}
+                    primary={`In a very rare case your ${deviceLabel.toLowerCase()} may get disconnected when your display goes into sleep. This may disrupt any active file transfers`}
                   />
                 </ListItem>
 
@@ -671,7 +654,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                   <ListItemIcon>
                     <LockOpenIcon />
                   </ListItemIcon>
-                  <ListItemText primary="Unlock your Android device" />
+                  <ListItemText primary="请解锁您的安卓设备" />
                 </ListItem>
 
                 <ListItem>
@@ -679,11 +662,11 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <RadioButtonCheckedIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`Open ${deviceLabel.toLowerCase()}'s Settings > Display > Sleep and set it to 30 minutes or whatever the highest setting is`}
+                    primary={`Open ${deviceLabel.toLowerCase()}'s Settings > Display > Sleep and set it as 30 minutes or whatever is the highest`}
                     secondary={
                       <img
                         src={imgsrc(`help/sleep-setting.jpg`)}
-                        alt="Sleep settings"
+                        alt="睡眠设置"
                         className={styles.imagePlaceholder}
                       />
                     }
@@ -699,7 +682,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`I keep seeing "Quit 'Android File Transfer' app (by Google) and Refresh"`}
+                {`我总是看到 "退出 'Android File Transfer' 应用（由 Google 提供）并刷新"`}
               </Typography>
             </AccordionSummary>
 
@@ -709,7 +692,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                   <ListItemIcon>
                     <DeleteIcon />
                   </ListItemIcon>
-                  <ListItemText primary="Quit and uninstall Google's 'Android File Transfer' app" />
+                  <ListItemText primary="退出并卸载谷歌的'Android File Transfer'应用" />
                 </ListItem>
 
                 <RenderBasicConnection showUnplugPhone={false} />
@@ -721,7 +704,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`My phone is still not connecting`}
+                {`我的手机仍然无法连接`}
               </Typography>
             </AccordionSummary>
 
@@ -732,15 +715,14 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <DeleteIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary="Uninstall Samsung Smart Switch if installed"
+                    primary="如果已安装 Samsung SmartSwitch，请将其卸载"
                     secondary={
                       <a
                         onClick={(events) => {
                           openExternalUrl(DELETE_KEIS_SMARTSWITCH_URL, events);
                         }}
                       >
-                        How to remove Samsung Smart Switch and drivers from your
-                        MacBook
+                        如何从 MacBook 中移除 Samsung SmartSwitch 及其驱动
                       </a>
                     }
                   />
@@ -751,8 +733,8 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <PowerIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary="Try changing the MTP mode"
-                    secondary={`Settings > Tab > Change the "MTP Mode"`}
+                    primary="尝试更改MTP模式"
+                    secondary={`设置 > 标签 > 更改“MTP模式”`}
                   />
                 </ListItem>
 
@@ -765,7 +747,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`I keep seeing "${localErrorDictionary.noPerm}" error whenever I try to open a folder in the Local Disk pane`}
+                {`我每次尝试打开本地磁盘窗格中的文件夹时都看到 "${localErrorDictionary.noPerm}" 错误`}
               </Typography>
             </AccordionSummary>
 
@@ -776,7 +758,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <FolderSpecialIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`macOS requires that you provide access to your Documents, Desktop, Downloads, and Bin folders, iCloud Drive, the folders of third-party cloud storage providers, removable media, and external drives`}
+                    primary={`macOS 需要您提供对文档、桌面、下载和废纸篓文件夹、iCloud Drive、第三方云存储提供商的文件夹、可移动媒体和外部驱动器的访问权限`}
                   />
                 </ListItem>
 
@@ -785,7 +767,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <ThumbUpIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`Tap on the "OK" button if you see a "${APP_NAME} would like to access files in your..." pop-up while trying to open a folder`}
+                    primary={`Tap on the "Ok" button, if you see a "${APP_NAME} would like to access files in your..." pop up while trying to open a folder`}
                     secondary={
                       <img
                         src={imgsrc(`help/macos-directory-access.jpg`)}
@@ -800,7 +782,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <FiberManualRecordIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`If you keep getting the "${localErrorDictionary.noPerm}" error, then you may need to give access to these folders by going to "Security and Privacy" in "System Preferences"`}
+                    primary={`If you keep getting the "${localErrorDictionary.noPerm}" error then you may need to give access to these folders by going to "Security and Privacy" in "System Preferences"`}
                   />
                 </ListItem>
                 <ListItem>
@@ -808,8 +790,8 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <SettingsIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`Open macOS "System Preferences" > "Security and Privacy" > "Privacy Tab"`}
-                    secondary={`Tap on the "Click the lock to make changes" button and authenticate yourself`}
+                    primary={`打开 macOS "系统偏好设置" > "安全性与隐私" > "隐私" 标签`}
+                    secondary={`点击 "点击锁定以进行更改" 按钮并进行身份验证`}
                   />
                 </ListItem>
 
@@ -818,7 +800,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <ListAltIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`In the left-hand side pane, find the "Files and Folders" option, select it. In the right-hand side pane, find "${APP_NAME}"`}
+                    primary={`In the left hand side pane find the "Files and Folders" option, select it. In the right hand side pane find "${APP_NAME}"`}
                   />
                 </ListItem>
 
@@ -827,13 +809,13 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <CheckIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`Mark all the folders to which you want to provide ${APP_NAME} access`}
+                    primary={`标记您希望授予 ${APP_NAME} 访问权限的所有文件夹`}
                     secondary={
                       <img
                         src={imgsrc(
                           `help/privacy-restricted-folder-access.png`
                         )}
-                        alt="Files and Folders"
+                        alt="文件与文件夹"
                         className={styles.imagePlaceholder}
                       />
                     }
@@ -847,7 +829,7 @@ class HelpPhoneNotRecognized extends PureComponent {
           <Accordion className={styles.expansionRoot}>
             <AccordionSummary expandIcon={<ExpandMoreIcon />}>
               <Typography className={styles.heading}>
-                {`I am still being denied access to some of the folders in the Local Disk pane`}
+                {`我仍然无法访问本地磁盘窗格中的某些文件夹`}
               </Typography>
             </AccordionSummary>
 
@@ -858,7 +840,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <FolderSpecialIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`macOS requires that you provide access to your Documents, Desktop, Downloads, and Bin folders, iCloud Drive, the folders of third-party cloud storage providers, removable media, and external drives`}
+                    primary={`macOS 需要您提供对文档、桌面、下载和废纸篓文件夹、iCloud Drive、第三方云存储提供商的文件夹、可移动媒体和外部驱动器的访问权限`}
                   />
                 </ListItem>
                 <ListItem>
@@ -866,7 +848,7 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <FiberManualRecordIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`If you still keep getting the "${localErrorDictionary.noPerm}" error, then you may grant "Full Disk Access" by going to "Security and Privacy" in "System Preferences"`}
+                    primary={`If you still keep getting the "${localErrorDictionary.noPerm}" error then you may grant "Full Disk Access" by going to "Security and Privacy" in "System Preferences"`}
                   />
                 </ListItem>
                 <ListItem>
@@ -874,8 +856,8 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <SettingsIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`Open macOS "System Preferences" > "Security and Privacy" > "Privacy Tab"`}
-                    secondary={`Tap on the "Click the lock to make changes" button and authenticate yourself`}
+                    primary={`打开 macOS "系统偏好设置" > "安全性与隐私" > "隐私" 标签`}
+                    secondary={`点击 "点击锁定以进行更改" 按钮并进行身份验证`}
                   />
                 </ListItem>
 
@@ -884,11 +866,11 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <ListAltIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`In the left-hand side pane, find the "Full Disk Access" option, select it. In the right-hand side pane, find "${APP_NAME}"`}
+                    primary={`In the left hand side pane find the "Full Disk Access" option, select it. In the right hand side pane find "${APP_NAME}"`}
                     secondary={
                       <img
                         src={imgsrc(`help/full-disk-access.png`)}
-                        alt="Files and Folders"
+                        alt="文件与文件夹"
                         className={styles.imagePlaceholder}
                       />
                     }
@@ -900,11 +882,11 @@ class HelpPhoneNotRecognized extends PureComponent {
                     <CheckIcon />
                   </ListItemIcon>
                   <ListItemText
-                    primary={`If you don't find ${APP_NAME} in the list, then tap on the "+" button and select "${APP_NAME}" by navigating to the "Applications" folder`}
+                    primary={`If you didn't find ${APP_NAME} in the list, then tap on the "+" button and select "${APP_NAME}" by navigating to the "Application" folder`}
                     secondary={
                       <img
                         src={imgsrc(`help/full-disk-access-file-picker.jpeg`)}
-                        alt="Files and Folders"
+                        alt="文件与文件夹"
                         className={styles.imagePlaceholder}
                       />
                     }
